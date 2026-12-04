@@ -4,14 +4,16 @@
 
 ### About me
 - I'm from Manchester! 📌
+- Currently in College doing Software Development.
 - Junior Web Developer and AI Solutions at IBM.
 - Production Team for [BiomeBattle](https://twitter.com/BiomeBattle)
 - I used linux before it was cool.
 
 ### Projects
-- Currently in College doing Software Development.
+
 - Development, Event, and general runner for [BiomeBattle](https://twitter.com/BiomeBattle)
 - Web-dev for [Klyx](https://klyx.org/) and [MC Mayhem](https://mcmayhem.live/)
+- [Discord RPC](https://github.com/decbr/better-unbeatable-rpc) for UNBEATABLE
 - [fgmd](https://fgmd.dev/), my markdown toolkit for web.
 
 ### Skills
